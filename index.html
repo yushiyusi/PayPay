@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>送金確認</title>
+
+<style>
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#f2f2f2;
+}
+
+.header{
+  background:#ff0033;
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-size:24px;
+  font-weight:bold;
+}
+
+.card{
+  background:white;
+  width:320px;
+  margin:80px auto;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);
+  text-align:center;
+}
+
+.amount{
+  font-size:42px;
+  margin:20px 0;
+}
+
+.status{
+  font-size:18px;
+  color:#666;
+}
+
+.loader{
+  margin-top:20px;
+  border:6px solid #eee;
+  border-top:6px solid #ff0033;
+  border-radius:50%;
+  width:40px;
+  height:40px;
+  animation:spin 1s linear infinite;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+@keyframes spin{
+  0%{transform:rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">PayPay</div>
+
+<div class="card">
+  <div>送金受け取り待ち</div>
+  <div class="amount">¥7,500</div>
+
+  <div class="status" id="status">
+    送金を確認しています...
+  </div>
+
+  <div class="loader"></div>
+</div>
+
+<script>
+setTimeout(function(){
+  document.getElementById("status").innerText = "そんな甘い話はありません。大人でしょ？おじか笑";
+},4000);
+</script>
+
+</body>
+</html>
